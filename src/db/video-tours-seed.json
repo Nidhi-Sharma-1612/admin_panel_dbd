@@ -1,0 +1,207 @@
+{
+  "site": "kevin",
+  "page": "video-tours",
+  "sections": {
+    "homepage": {
+      "eyebrow": "Video tours",
+      "heading": "Take a look inside",
+      "intro": "Short video tours of some of our favourite apartments."
+    },
+    "tours": {
+      "items": [
+        {
+          "propertyId": "572007",
+          "apartment": "Carré d'Or- Santa Clara – direct beach access – bay views",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TXno9_I4HdM",
+          "homepage": ""
+        },
+        {
+          "propertyId": "572008",
+          "apartment": "Golden Sunrise – Santa Clara – direct access to the beach",
+          "youtubeUrl": "https://www.youtube.com/watch?v=kkCr57QBE70",
+          "homepage": ""
+        },
+        {
+          "propertyId": "572010",
+          "apartment": "Oasis Sea & Sky - Nogalera - City Center - Balcony-Sea view",
+          "youtubeUrl": "https://www.youtube.com/watch?v=IwnETsH-OCI",
+          "homepage": ""
+        },
+        {
+          "propertyId": "572011",
+          "apartment": "Andalucia Dream – bright with sea views – 2-bedroom",
+          "youtubeUrl": "https://www.youtube.com/watch?v=6r-QBCUGpk0",
+          "homepage": ""
+        },
+        {
+          "propertyId": "576335",
+          "apartment": "Cocoon Studio - 1 BR- Terrace - City centre",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "579656",
+          "apartment": "Lucia Nogalera - Bright, renovated, spacious flat",
+          "youtubeUrl": "https://www.youtube.com/watch?v=iIAHdXYh71Y",
+          "homepage": ""
+        },
+        {
+          "propertyId": "585467",
+          "apartment": "Blue Pearl Nogalera – town centre – Spacious flat",
+          "youtubeUrl": "https://www.youtube.com/watch?v=_E3bN8jeGtk",
+          "homepage": ""
+        },
+        {
+          "propertyId": "602577",
+          "apartment": "Hélios - City Center - Parking including",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "626946",
+          "apartment": "The Lodge - Torre La Roca",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "634882",
+          "apartment": "Atlantis - Torre La Roca - Stylish Apartment- Sea ​​View",
+          "youtubeUrl": "https://www.youtube.com/watch?v=lQ7-DtxkhIg",
+          "homepage": ""
+        },
+        {
+          "propertyId": "637112",
+          "apartment": "Serenity - Private SPA",
+          "youtubeUrl": "https://www.youtube.com/watch?v=9SxIqepir3k",
+          "homepage": ""
+        },
+        {
+          "propertyId": "643428",
+          "apartment": "Lovely World: stylish apartment – bay views –  pool",
+          "youtubeUrl": "https://www.youtube.com/watch?v=CaWqBMC1IqQ",
+          "homepage": ""
+        },
+        {
+          "propertyId": "661310",
+          "apartment": "Colmena 69 - City Center",
+          "youtubeUrl": "https://www.youtube.com/watch?v=RTcOqu7Xr9w",
+          "homepage": ""
+        },
+        {
+          "propertyId": "680511",
+          "apartment": "The Garden – 2 Bedrooms & 2 Baths – La Nogalera - City Cente",
+          "youtubeUrl": "https://www.youtube.com/watch?v=VRzlOiFB744",
+          "homepage": ""
+        },
+        {
+          "propertyId": "684147",
+          "apartment": "Amazonia – Downtown Torremolinos – Quiet Apartment for 4 Gue",
+          "youtubeUrl": "https://www.youtube.com/watch?v=za8squXg53Y",
+          "homepage": ""
+        },
+        {
+          "propertyId": "691265",
+          "apartment": "Costa Relax – Pool & Beach Access – La Roca Tower",
+          "youtubeUrl": "https://www.youtube.com/watch?v=PULWw8dAxjU",
+          "homepage": ""
+        },
+        {
+          "propertyId": "691460",
+          "apartment": "Sira – Central Studio w/ Balcony – 10min to Beach",
+          "youtubeUrl": "https://www.youtube.com/watch?v=x1_eiMMQRM0",
+          "homepage": ""
+        },
+        {
+          "propertyId": "712378",
+          "apartment": "Sky Heaven- 2 spacious BR – Heart of Torremolinos",
+          "youtubeUrl": "https://www.youtube.com/watch?v=ij_iOgWic74",
+          "homepage": ""
+        },
+        {
+          "propertyId": "728175",
+          "apartment": "Sunny Waves",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "756583",
+          "apartment": "Ocean Sounds",
+          "youtubeUrl": "https://www.youtube.com/watch?v=h9P9lSpodnc",
+          "homepage": ""
+        },
+        {
+          "propertyId": "781702",
+          "apartment": "Lili Sun – Bright Spacious Studio – 10th Floor – Heart of To",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "794030",
+          "apartment": "Horizon Del Mar – Sea Views & Plunge Pool – 2BR, 2BA, Sleeps",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Uf-22CyL2ks",
+          "homepage": ""
+        },
+        {
+          "propertyId": "794031",
+          "apartment": "Terrazas – Private Jacuzzi & Convertible Terrace – Sleeps 4",
+          "youtubeUrl": "https://www.youtube.com/watch?v=HM9pV7pUrIY",
+          "homepage": ""
+        },
+        {
+          "propertyId": "803475",
+          "apartment": "islas La Nogalera- city center- Garden view",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "804793",
+          "apartment": "Sunrise La Nogalera, city centre – swimming pools – sea view",
+          "youtubeUrl": "https://www.youtube.com/watch?v=0zjEBzoVQko",
+          "homepage": ""
+        },
+        {
+          "propertyId": "808620",
+          "apartment": "Urban Peace - centro - piscina - Terraza privada",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "811821",
+          "apartment": "The Nest City Center",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "815523",
+          "apartment": "Aqua - City center, Pool, 2 bedrooms",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "815527",
+          "apartment": "Sunset Aux Premières Loges - La Nogalera",
+          "youtubeUrl": "",
+          "homepage": ""
+        },
+        {
+          "propertyId": "821242",
+          "apartment": "Bay View Nogalera",
+          "youtubeUrl": "https://www.youtube.com/watch?v=vd-1k8czM6w",
+          "homepage": ""
+        },
+        {
+          "propertyId": "831643",
+          "apartment": "Brisa del Carmen",
+          "youtubeUrl": "https://www.youtube.com/watch?v=84LAWA6p6Qw",
+          "homepage": ""
+        },
+        {
+          "propertyId": "837745",
+          "apartment": "Consuelo Del Mar, Jaccuzi Y Mini-Piscina",
+          "youtubeUrl": "https://www.youtube.com/watch?v=SsIZXVFnUXQ",
+          "homepage": ""
+        }
+      ]
+    }
+  }
+}

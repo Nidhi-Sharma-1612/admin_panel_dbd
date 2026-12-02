@@ -1,8 +1,9 @@
 // Small, scoped help notes shown under specific fields in the generic
 // section editor. The editor itself stays fully generic — this is just a
 // lookup table, so adding a note for one page/field never affects any
-// other page's fields. Used by kevin's partner pages and vacaytothesmokies'
-// specials page (lib/data is irrelevant here; this file has no site-specific imports).
+// other page's fields. Used by kevin's partner pages, kevin's video-tours
+// page, and vacaytothesmokies' specials page (this file has no site-specific
+// imports — pageSlug alone is enough to scope each lookup).
 
 const PARTNER_PAGE_SLUGS = ["partners-fr", "partners-es", "partners-en"];
 
@@ -54,14 +55,28 @@ const SPECIALS_ITEM_FIELD_HELP: Record<string, string> = {
   "enhancements:show": "yes to show this item, no to hide it (e.g. Valentine's outside February).",
 };
 
+// kevin's "video-tours" page (no other site has a page with this slug).
+const VIDEO_TOURS_FIELD_HELP: Record<string, string> = {
+  "tours:items": "One row per apartment. Don't delete rows. To hide a video, empty its link.",
+};
+
+const VIDEO_TOURS_ITEM_FIELD_HELP: Record<string, string> = {
+  "tours:propertyId": "Lodgify ID. Do not change.",
+  "tours:apartment": "Label only, to help you find the apartment.",
+  "tours:youtubeUrl": "Paste any YouTube link. Leave empty to hide the video button.",
+  "tours:homepage": "Type yes to show this video on the homepage (6 at most, in list order).",
+};
+
 export function getFieldHelp(pageSlug: string, sectionKey: string, fieldKey: string): string | undefined {
   if (pageSlug === "specials") return SPECIALS_FIELD_HELP[`${sectionKey}:${fieldKey}`];
+  if (pageSlug === "video-tours") return VIDEO_TOURS_FIELD_HELP[`${sectionKey}:${fieldKey}`];
   if (!PARTNER_PAGE_SLUGS.includes(pageSlug)) return undefined;
   return SECTION_FIELD_HELP[`${sectionKey}:${fieldKey}`];
 }
 
 export function getItemFieldHelp(pageSlug: string, sectionKey: string, itemFieldKey: string): string | undefined {
   if (pageSlug === "specials") return SPECIALS_ITEM_FIELD_HELP[`${sectionKey}:${itemFieldKey}`];
+  if (pageSlug === "video-tours") return VIDEO_TOURS_ITEM_FIELD_HELP[`${sectionKey}:${itemFieldKey}`];
   if (!PARTNER_PAGE_SLUGS.includes(pageSlug)) return undefined;
   return ITEM_FIELD_HELP[`${sectionKey}:${itemFieldKey}`];
 }
