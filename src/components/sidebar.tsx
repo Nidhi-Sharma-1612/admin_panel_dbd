@@ -18,6 +18,7 @@ import {
 import { Logo } from "@/components/logo";
 import { logoutAction, switchSiteAction } from "@/app/(admin)/actions";
 import type { UserRole } from "@/lib/auth";
+import { isFeatureEnabled } from "@/lib/site-features";
 
 const SUPER_ADMIN_PANEL_NAV_ITEMS = [
   { href: "/", label: "Overview", icon: LayoutGrid },
@@ -58,7 +59,13 @@ export function Sidebar({
   const [, startTransition] = useTransition();
   const activeSite = sites.find((s) => s.id === activeSiteId) ?? sites[0];
   const selectedValue = isSuperAdminPanel ? "" : activeSite?.id ?? "";
-  const navItems = isSuperAdminPanel ? SUPER_ADMIN_PANEL_NAV_ITEMS : PER_SITE_NAV_ITEMS;
+  const navItems = isSuperAdminPanel
+    ? SUPER_ADMIN_PANEL_NAV_ITEMS
+    : PER_SITE_NAV_ITEMS.filter(
+        (item) =>
+          (item.href !== "/faqs" || isFeatureEnabled(activeSite?.slug, "faqs")) &&
+          (item.href !== "/blog" || isFeatureEnabled(activeSite?.slug, "blog")),
+      );
 
   return (
     <aside className="flex h-screen w-64 shrink-0 flex-col bg-(--sidebar-bg)">

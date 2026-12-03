@@ -5,12 +5,15 @@ import { Plus, ChevronRight, FileText } from "lucide-react";
 import { db } from "@/db";
 import { articles } from "@/db/schema";
 import { getCurrentUser } from "@/lib/auth";
+import { isFeatureEnabled } from "@/lib/site-features";
 import { PageHeader } from "@/components/page-header";
 
 export default async function BlogPage() {
   const user = await getCurrentUser();
   if (user?.role === "super_admin" && user.activeSiteId === null) redirect("/");
   const siteId = user?.activeSiteId ?? user?.sites[0]?.id;
+  const siteSlug = user?.sites.find((s) => s.id === siteId)?.slug;
+  if (!isFeatureEnabled(siteSlug, "blog")) redirect("/");
 
   const rows = siteId
     ? await db

@@ -16,6 +16,7 @@ import Link from "next/link";
 import { db } from "@/db";
 import { faqs, pages, pageSections, activityLog, sites, users } from "@/db/schema";
 import { getCurrentUser, isSuperAdminPanel } from "@/lib/auth";
+import { isFeatureEnabled } from "@/lib/site-features";
 import { SwitchSiteButton } from "./switch-site-button";
 
 const STAT_CARDS = [
@@ -84,6 +85,8 @@ export default async function OverviewPage() {
   };
 
   const liveUrl = site?.frontendUrl || (site?.domain ? `https://${site.domain}` : null);
+  const faqsEnabled = isFeatureEnabled(site?.slug, "faqs");
+  const visibleStatCards = STAT_CARDS.filter((card) => card.key !== "faqs" || faqsEnabled);
 
   return (
     <div className="space-y-8">
@@ -113,8 +116,8 @@ export default async function OverviewPage() {
         )}
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-        {STAT_CARDS.map((card) => {
+      <div className={`grid grid-cols-1 gap-4 ${visibleStatCards.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
+        {visibleStatCards.map((card) => {
           const Icon = card.icon;
           return (
             <Link
@@ -200,14 +203,16 @@ export default async function OverviewPage() {
                 <LinkIcon className="size-4" /> Navbar &amp; footer links
               </Link>
             </li>
-            <li>
-              <Link
-                href="/faqs/new"
-                className="flex items-center gap-2.5 rounded-lg px-2 py-2.5 text-slate-700 transition-colors hover:bg-slate-50 hover:text-accent-dark"
-              >
-                <MessageCirclePlus className="size-4" /> New FAQ
-              </Link>
-            </li>
+            {faqsEnabled && (
+              <li>
+                <Link
+                  href="/faqs/new"
+                  className="flex items-center gap-2.5 rounded-lg px-2 py-2.5 text-slate-700 transition-colors hover:bg-slate-50 hover:text-accent-dark"
+                >
+                  <MessageCirclePlus className="size-4" /> New FAQ
+                </Link>
+              </li>
+            )}
           </ul>
         </div>
       </div>
