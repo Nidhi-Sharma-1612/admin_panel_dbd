@@ -67,6 +67,89 @@ async function main() {
         heading1: "A Little Wild.",
         heading2: "Wonderfully Secluded.",
         tagline: "Twelve rustic cabins on a thirty-acre river preserve in the Smokies, designed and built for nature and romance.",
+        // Exactly 4 — the crossfade CSS animation is built for a fixed 24s/4-slide cycle.
+        slides: [
+          { image: "https://kendra.weblaucher.com/images/property/01.jpg", alt: "Aerial view of a cabin among red and gold fall trees" },
+          { image: "https://kendra.weblaucher.com/images/mountain-laurel/01.jpg", alt: "Mountain Laurel log cabin in fall color" },
+          { image: "https://kendra.weblaucher.com/images/property/03.jpg", alt: "The river in fall, gold trees reflected in still water" },
+          { image: "https://kendra.weblaucher.com/images/mountain-mint/02.jpg", alt: "Rocking chairs before a stone fireplace" },
+        ],
+      },
+    },
+    {
+      pageSlug: "home",
+      sectionKey: "insideEveryCabin",
+      content: {
+        title: "Three small luxuries,",
+        accent: "waiting for you.",
+        intro: "Whichever wildflower you choose, the evening ritual is the same: a soak under the trees, a fire in the hearth, and a jacuzzi built for two.",
+        features: [
+          { title: "A private hot tub", body: "On your own deck, with nothing but forest beyond the rail.", image: "https://kendra.weblaucher.com/images/golden-glow/03.jpg" },
+          { title: "A heart-shaped jacuzzi", body: "For two, a few steps from the bed.", image: "https://kendra.weblaucher.com/images/pine-needle/04.jpg" },
+          { title: "A wood-burning fireplace", body: "Stone hearths with rockers pulled up close.", image: "https://kendra.weblaucher.com/images/foxglove/02.jpg" },
+        ],
+      },
+    },
+    {
+      pageSlug: "home",
+      sectionKey: "factTile",
+      content: { title: "Twelve cabins,", accent: "one quiet mountain.", image: "https://kendra.weblaucher.com/images/property/04.jpg" },
+    },
+    {
+      pageSlug: "home",
+      sectionKey: "cabinsShowcase",
+      content: {
+        title: "Rustic and romantic,",
+        accent: "tucked into the trees.",
+        intro: "Twelve rustic mountain hideaways, each with its own name inspired by the flowers, forests, and natural beauty of the Smokies.",
+      },
+    },
+    {
+      pageSlug: "home",
+      sectionKey: "madeForTwo",
+      content: {
+        image: "https://kendra.weblaucher.com/images/pine-needle/02.jpg",
+        caption: "Pine Needle · bed, fire & jacuzzi for two",
+        title: "Honeymoons, anniversaries,",
+        accent: "and no particular reason.",
+        intro: "Whatever you're celebrating, there's a cabin in the woods with room for just the two of you.",
+        occasions: [
+          { title: "Honeymoons", body: "Start married life by your own fire." },
+          { title: "Anniversaries", body: "A quiet night to celebrate the years." },
+          { title: "Elopements", body: "Stay five nights and add a private ceremony." },
+          { title: "Just because", body: "No reason needed. Just the two of you." },
+        ],
+        noteLabel: "Elope in the Smokies:",
+        note: "stay five nights or more and add a private ceremony in the log chapel at Creekwalk Inn at Whisperwood Farm ($599).",
+        ctaLabel: "See our specials",
+      },
+    },
+    {
+      pageSlug: "home",
+      sectionKey: "riverPath",
+      content: {
+        title: "A trail through the woods,",
+        accent: "down to the water.",
+        intro: "A private trail winds from the cabins to a bend in the river: 700 ft of riverbank, a swimming hole, and nobody else.",
+        steps: [
+          { title: "Leave from your cabin", body: "Hand-carved signs mark the way.", image: "https://kendra.weblaucher.com/images/mountain-laurel/12.jpg" },
+          { title: "Through 30 acres of hardwoods", body: "Gold and copper every October.", image: "https://kendra.weblaucher.com/images/property/08.jpg" },
+          { title: "Swim at the river bend", body: "A deep, quiet pool all to yourselves.", image: "https://kendra.weblaucher.com/images/property/06.jpg" },
+        ],
+      },
+    },
+    {
+      pageSlug: "home",
+      sectionKey: "guestReviews",
+      content: { title: "In our guests'", accent: "own words." },
+    },
+    {
+      pageSlug: "global",
+      sectionKey: "bookDirect",
+      content: {
+        image: "https://kendra.weblaucher.com/images/golden-glow/02.jpg",
+        title: "Your cabin is waiting",
+        accent: "on the mountain.",
       },
     },
     {
@@ -76,7 +159,7 @@ async function main() {
         title: "Find your",
         accent: "hideaway.",
         intro: `Eleven studios for two and one family cabin, spread across 30 wooded acres. Pick your dates to see live prices.`,
-        image: "/images/property/14.jpg",
+        image: "https://kendra.weblaucher.com/images/property/14.jpg",
       },
     },
     {
@@ -175,7 +258,7 @@ async function main() {
       pageSlug: "contact",
       sectionKey: "panel",
       content: {
-        image: "/images/property/01.jpg",
+        image: "https://kendra.weblaucher.com/images/property/01.jpg",
         note: "The address marks the start of the private drive. Arrival directions are sent after you book, so please don't rely on GPS past that point.",
       },
     },
@@ -192,7 +275,7 @@ async function main() {
       pageSlug: "the-property",
       sectionKey: "hero",
       content: {
-        image: "/images/property/04.jpg",
+        image: "https://kendra.weblaucher.com/images/property/04.jpg",
         title: "Thirty acres of woods,",
         accent: "and a river of your own.",
         intro: "A private mountainside in the Smokies, kept wild for our guests. Twelve cabins, one trail, and a quiet bend in the river.",
@@ -210,9 +293,9 @@ async function main() {
           { title: "Hand-carved signs", body: "Each cabin sits on its own lane, marked with a sign carved with its wildflower." },
           { title: "Room to wander", body: "No neighbors on your deck. Just birdsong, the river and the trees." },
         ],
-        photo1: "/images/property/01.jpg",
-        photo2: "/images/property/08.jpg",
-        photo3: "/images/property/13.jpg",
+        photo1: "https://kendra.weblaucher.com/images/property/01.jpg",
+        photo2: "https://kendra.weblaucher.com/images/property/08.jpg",
+        photo3: "https://kendra.weblaucher.com/images/property/13.jpg",
       },
     },
     {
@@ -223,11 +306,11 @@ async function main() {
         accent: "down to the water.",
         intro: "Pack a picnic and follow the trail through the woods. At the bottom, the river bends around a deep, quiet pool: perfect for a summer swim, a fishing line, or sitting on the rocks.",
         items: [
-          { image: "/images/property/15.jpg", caption: "The river bend" },
-          { image: "/images/property/02.jpg", caption: "The swimming hole" },
-          { image: "/images/property/12.jpg", caption: "The trail down" },
-          { image: "/images/property/06.jpg", caption: "Riverbank in October" },
-          { image: "/images/property/03.jpg", caption: "Rocks for sitting" },
+          { image: "https://kendra.weblaucher.com/images/property/15.jpg", caption: "The river bend" },
+          { image: "https://kendra.weblaucher.com/images/property/02.jpg", caption: "The swimming hole" },
+          { image: "https://kendra.weblaucher.com/images/property/12.jpg", caption: "The trail down" },
+          { image: "https://kendra.weblaucher.com/images/property/06.jpg", caption: "Riverbank in October" },
+          { image: "https://kendra.weblaucher.com/images/property/03.jpg", caption: "Rocks for sitting" },
         ],
       },
     },
@@ -260,7 +343,7 @@ async function main() {
       pageSlug: "specials",
       sectionKey: "hero",
       content: {
-        image: "/images/passion-flower/02.jpg",
+        image: "https://kendra.weblaucher.com/images/passion-flower/02.jpg",
         title: "Stay a little longer,",
         accent: "slow down a little more.",
         intro: "A private elopement in the Smokies, a quiet midweek escape, or a full week in the woods.",
@@ -372,7 +455,7 @@ async function main() {
       excerpt: "The leaves change from the top of the mountains down. Here's how to time your trip, and the drives and walks that show it off best.",
       category: "Seasons",
       publishedAt: "2026-11-20",
-      coverImage: "/images/property/05.jpg",
+      coverImage: "https://kendra.weblaucher.com/images/property/05.jpg",
       cabins: ["mountain-laurel", "forget-me-not"],
       body: `Fall is the busiest and most beautiful time of year in the Great Smoky Mountains. The park holds more than a hundred kinds of native trees, so instead of one color, whole ridges turn gold, copper, scarlet and plum at once.
 
@@ -411,7 +494,7 @@ Some of the best color is on the mountain itself. Our 30 acres of hardwoods turn
       excerpt: "Hot tubs, waterfalls, slow dinners and one very good view. A relaxed two-day plan for couples, built around your cabin.",
       category: "For two",
       publishedAt: "2026-11-12",
-      coverImage: "/images/pine-needle/02.jpg",
+      coverImage: "https://kendra.weblaucher.com/images/pine-needle/02.jpg",
       cabins: ["pine-needle", "golden-glow"],
       body: `The best romantic weekends in the Smokies aren't packed with plans. This one leaves plenty of room for the fire, the hot tub and doing nothing at all.
 
@@ -445,7 +528,7 @@ Planning to marry? Stay five nights or more and you can add a private elopement 
       excerpt: "Four waterfall walks within reach of the cabins, with distances, difficulty and the best time to go.",
       category: "Hiking",
       publishedAt: "2026-11-02",
-      coverImage: "/images/property/02.jpg",
+      coverImage: "https://kendra.weblaucher.com/images/property/02.jpg",
       cabins: [],
       body: `The Smokies get a lot of rain, and that means waterfalls everywhere. Here are four favorites near the cabins, from an easy morning stroll to a full-day climb.
 
@@ -480,7 +563,7 @@ After a long hike, nothing beats getting back to the cabin and into the hot tub.
       excerpt: "Fewer crowds, clear views through bare trees and the best excuse for a fire. Why winter might be our favorite season, and how to plan for it.",
       category: "Seasons",
       publishedAt: "2026-10-24",
-      coverImage: "/images/silver-bell/05.jpg",
+      coverImage: "https://kendra.weblaucher.com/images/silver-bell/05.jpg",
       cabins: ["silver-bell", "passion-flower"],
       body: `Winter is the quiet season in the Smokies. The crowds thin out, the views open up through the bare trees, and a cabin with a fireplace and a hot tub feels exactly right.
 

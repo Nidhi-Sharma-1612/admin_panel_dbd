@@ -4,6 +4,8 @@
 const DISABLED_FEATURES: Record<string, ("faqs" | "blog")[]> = {
   // Historic George Hotel doesn't use FAQs or the blog.
   clem: ["faqs", "blog"],
+  // Gatlinburg Adventure Cabins doesn't use FAQs (it does use the Blog, for the Smoky Mountain Guide).
+  agatlinburgcabin: ["faqs"],
 };
 
 export function isFeatureEnabled(siteSlug: string | undefined | null, feature: "faqs" | "blog"): boolean {
